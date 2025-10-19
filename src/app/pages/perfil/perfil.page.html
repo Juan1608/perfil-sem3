@@ -1,0 +1,37 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Perfil de Usuario</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Información del Usuario</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <!-- Mostrar la imagen de usuario -->
+      <div class="user-info">
+        <ion-avatar>
+          <img src="assets/avatar.jpg" alt="Avatar de Usuario">
+        </ion-avatar>
+        <div>
+          <h3>Juan Nibelo</h3>
+          <p>juan.nibelo@example.com</p>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Actualizar Datos Personales</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-input placeholder="Nombre" [(ngModel)]="user.name"></ion-input>
+      <ion-input type="tel" placeholder="Teléfono" [(ngModel)]="user.phone"></ion-input>
+      <ion-input type="email" placeholder="Correo" [(ngModel)]="user.email"></ion-input>
+      <ion-button expand="full" (click)="saveChanges()">Guardar cambios</ion-button>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
